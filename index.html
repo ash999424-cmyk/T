@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Most Beautiful Lady ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#ff9ec4,#ffd6e8,#ffe8f0,#ffc8dd);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:430px;
+    max-width:90%;
+    background:rgba(255,255,255,0.95);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    animation:fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.crown{
+    font-size:70px;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+h1{
+    color:#e91e63;
+    margin:15px 0;
+    font-size:32px;
+}
+
+p{
+    color:#444;
+    font-size:18px;
+    line-height:1.8;
+}
+
+button{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#e91e63;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#c2185b;
+    transform:scale(1.08);
+}
+
+.heart{
+    position:fixed;
+    bottom:-30px;
+    color:#ff4081;
+    animation:rise linear forwards;
+}
+
+@keyframes rise{
+    from{
+        transform:translateY(0) scale(.6);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    to{
+        transform:translateY(-110vh) scale(1.4);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="crown">👑</div>
+
+    <h1>The Most Beautiful Lady</h1>
+
+    <p>
+        To the most beautiful and prettiest lady in the world ❤️<br><br>
+        Your smile brightens every room, your kindness touches every heart,
+        and your presence makes life more beautiful. ✨<br><br>
+        You are truly one of a kind, and you deserve endless happiness,
+        love, success, and all the beautiful moments life has to offer. 🌹
+    </p>
+
+    <button onclick="showMessage()">❤️ You Are Amazing ❤️</button>
+</div>
+
+<script>
+function showMessage(){
+    alert("🌹 You are the most beautiful lady in the world! ❤️");
+}
+
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(20+Math.random()*30)+"px";
+    heart.style.animationDuration=(5+Math.random()*4)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },9000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
